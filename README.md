@@ -1,3 +1,5 @@
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg) ![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/taufanriztiananwari/twin-lanterns-spot-the-difference/rank.svg) ![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/taufanriztiananwari/twin-lanterns-spot-the-difference/reward.svg)
+
 # Twin Lanterns — Spot the Difference
 
 Two postcards, almost twins. Somewhere between them, things have quietly
