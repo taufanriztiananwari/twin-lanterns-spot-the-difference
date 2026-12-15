@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Twin Lanterns — a spot-the-difference game across six illustrated postcards: night market, harbour, kite park, bakery street, mountain camp and coral cove.">
+<meta name="theme-color" content="#171233">
+<title>Twin Lanterns — Spot the Difference</title>
+<link rel="stylesheet" href="./css/spot-ui.css">
+</head>
+<body>
+<main id="wrap">
+  <h1 class="visually-hidden">Twin Lanterns — Spot the Difference</h1>
+
+  <!--
+    The whole game is painted on this single canvas (1280x720 logical
+    pixels, scaled by CSS and by devicePixelRatio in main-game.js).
+    Keyboard: arrows or WASD move the aim ring, Enter/Space marks a spot,
+    Tab swaps picture, H = hint, R = restart round, M = sound, Esc = leave.
+  -->
+  <canvas id="game" width="1280" height="720" tabindex="0" role="application"
+    aria-roledescription="spot the difference game"
+    aria-label="Twin Lanterns spot the difference game. Click or tap a difference in either picture to ring it on both. Keyboard: arrow keys or W A S D move the aim ring, Enter marks a spot, Tab switches picture, H takes a hint, R restarts the round, M toggles sound, Escape releases focus."></canvas>
+
+  <!-- Screen-reader announcements mirror the on-canvas message bar. -->
+  <p id="announcer" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+
+  <noscript>
+    <p class="noscript-note">Twin Lanterns needs JavaScript to paint its two pictures — please enable it to play.</p>
+  </noscript>
+</main>
+<script type="module" src="./js/main-game.js"></script>
+</body>
+</html>
